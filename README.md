@@ -64,6 +64,17 @@ src/server.js       Starts the server
 test/               Jest tests
 ```
 
+## Branching strategy
+
+We use **trunk-based development with short-lived branches**.
+
+- `main` is protected. Nobody pushes to it directly.
+- Each change goes on its own branch, named for the change (for example `add-emad`).
+- Every branch is merged through a pull request that another member approves.
+- Branches are small and deleted after merge.
+
+**Why:** small, frequent merges keep `main` always releasable. CI runs on every pull request, so problems show up early. Long-lived branches would delay feedback and cause merge conflicts, which is the opposite of what a DevOps pipeline needs.
+
 ## Licence
 
 MIT
